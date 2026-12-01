@@ -4,8 +4,8 @@
    ========================================================================== */
 
 .cs {
-  --cs-wide: 748px;
-  --cs-text: 680px;
+  --cs-wide: 798px;
+  --cs-text: 750px;
   --cs-frame: #ffffff;
   --cs-ease: cubic-bezier(.16, 1, .3, 1);
 }
@@ -1034,7 +1034,6 @@
 /* Figma exports toned down to the site's palette: near-monochrome, laid on paper */
 .cs-board { display: block; background: #fff; }
 .cs-restyle { display: block; width: 100%; filter: grayscale(0.92) contrast(1.06); mix-blend-mode: multiply; }
-a.cs-board { cursor: zoom-in; }
 
 /* ---- Journey map: site colours, round markers, full detail ---- */
 .cs-process .cs-journey { --label: 92px; min-width: 900px; font-size: 0.72rem; }
@@ -1644,7 +1643,7 @@ a.cs-board { cursor: zoom-in; }
 /* LifeWise: compact process artifacts and small before/after pairs */
 .cs-artifacts { display: grid; gap: 16px; margin: var(--space-4) 0 0; }
 .cs-artifacts figure { margin: 0; }
-.cs-artifacts a { display: block; padding: 12px; border: 1px solid var(--color-border); border-radius: 12px; background: #fff; }
+.cs-artifacts figure > div { display: block; padding: 12px; border: 1px solid var(--color-border); border-radius: 12px; background: #fff; }
 .cs-artifacts img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
 .cs-artifacts figcaption { margin-top: 8px; font-size: 0.8rem; line-height: 1.45; color: var(--color-text-muted); }
 @media (min-width: 760px) { .cs-artifacts { grid-template-columns: repeat(3, 1fr); } }
@@ -1679,7 +1678,7 @@ a.cs-board { cursor: zoom-in; }
 .cs-synth-card p b { font-weight: 600; color: var(--color-text); }
 .cs-jboard-final { padding-top: 0; }
 .cs-square { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; width: min(100%, 420px); aspect-ratio: 1; }
-.cs-square a { display: block; min-width: 0; overflow: hidden; border-radius: 6px; background: #fff; }
+.cs-square > div { display: block; min-width: 0; overflow: hidden; border-radius: 6px; background: #fff; }
 .cs-square img { display: block; width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; object-position: top; filter: grayscale(1) contrast(1.25) brightness(1.18); }
 .cs-square img[src*="sketch"] { object-position: center; }
 .cs-square { width: min(100%, 330px); }
@@ -1789,7 +1788,7 @@ a.cs-board { cursor: zoom-in; }
 .cs-prose { columns: auto; }
 .cs-hero .loop-device { width: 100%; padding: 11px; border-radius: 34px; }
 .cs-hero .loop { border-radius: 24px; }
-.cs-reel, .cs-reel--phone { --slide: min(700px, calc(100vw - 48px)); }
+.cs-reel, .cs-reel--phone { --slide: min(750px, calc(100vw - 48px)); }
 .cs-insight-art { aspect-ratio: 4 / 5; }
 .cs-process-row { grid-template-columns: 1fr; }
 
@@ -1910,3 +1909,32 @@ a.cs-board { cursor: zoom-in; }
   .cs-hero .cs-btn { padding: 8px 13px; font-size: 0.8rem; white-space: nowrap; }
   .cs-hero:has(.cs-hero-media--shot) .cs-hero-media { width: min(100%, max(250px, calc((100svh - 500px) * 1.94))); }
 }
+
+/* ---- body text one step smaller ---- */
+.cs-prose p, .cs-summary { font-size: 0.94rem; line-height: 1.65; }
+.cs-rationale dd, .cs-decision-note { font-size: 0.89rem; line-height: 1.58; }
+.cs-table, .cs-current-note { font-size: 0.88rem; }
+.cs-insight p, .cs-steps li, .cs-synth-card p, .cs-criteria li, .cs-funnel dd { font-size: 0.86rem; }
+.cs-reel-copy p:last-child { font-size: 0.9rem; }
+
+/* ---- charts and images placed in the left column, under the finding's title ---- */
+.cs-decision-side { min-width: 0; display: grid; gap: 20px; align-content: start; }
+.cs-decision-side .cs-bars { padding: 16px; border-radius: 12px; }
+.cs-decision-side .cs-bars-title { margin-bottom: 12px; font-size: 0.78rem; }
+.cs-decision-side .cs-bars ul { gap: 8px; }
+.cs-decision-side .cs-bars li { grid-template-columns: 92px minmax(0, 1fr); gap: 8px; font-size: 0.72rem; }
+.cs-decision-side .cs-bars li > span:last-child { gap: 6px; }
+.cs-decision-side .cs-bars i { height: 11px; width: calc((100% - 34px) * var(--v) / 100); }
+.cs-decision-side .cs-bars figcaption { margin-top: 12px; font-size: 0.7rem; }
+.cs-decision-side .cs-strip > div { flex-direction: column; }
+.cs-decision-side .cs-strip figcaption { font-size: 0.74rem; line-height: 1.45; }
+@media (min-width: 760px) {
+  .cs-decision-head:has(.cs-decision-side) { grid-template-columns: 300px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 36px; }
+  .cs-decision-head:has(.cs-decision-side) .cs-decision-title { margin-bottom: 20px; }
+  .cs-decision-head:has(.cs-decision-side) .cs-rationale { grid-column: 2; grid-row: 1 / 3; }
+  .cs-decision-side { grid-column: 1; grid-row: 2; }
+}
+.cs-decision-side .cs-strip > div > img { flex: none; width: 100%; height: auto; max-height: none; }
+.cs-decision-head:has(.cs-decision-side) .cs-rationale { align-content: start; }
+.cs-decision-side .cs-strip > div > img:first-child { aspect-ratio: 1.75; object-fit: cover; object-position: 50% 8%; }
+.cs-decision-side .cs-bars li span:first-child { letter-spacing: -0.01em; }

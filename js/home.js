@@ -1,5 +1,5 @@
 // Hannah Huang portfolio — landing page scroll choreography.
-// As the page scrolls through the first ~60vh, the headline collapses to
+// As the page scrolls through the first third of a screen, the headline collapses to
 // name + role and docks top-left as a sidebar, and
 // the work grid slides up beside it.
 
@@ -11,7 +11,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroLinks = document.getElementById('heroLinks');
   const work = document.getElementById('work');
   const introSlot = document.getElementById('introSlot');
-  const scrollCue = document.querySelector('.scroll-cue');
   const headline = copy.querySelector('.l2');
   const cards = document.querySelectorAll('.work-card');
 
@@ -23,8 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const lerp = (a, b, t) => a + (b - a) * t;
 
 
-  // ---- Cards blur/scale in the first time they enter view (after the dive starts) ----
-  let cardsArmed = false;
+  // ---- Cards blur/scale in the first time they enter view ----
   const cardObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -35,6 +33,8 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     { threshold: 0.12 }
   );
+  // let the name and bio arrive first
+  setTimeout(() => cards.forEach((card) => cardObserver.observe(card)), 700);
 
   let geo = null;
   function measure() {
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function update() {
     const y = window.scrollY;
     const { vh } = geo;
-    const t = smoothstep(clamp01((y - 0.07 * vh) / (0.45 * vh)));
+    const t = smoothstep(clamp01((y - 0.02 * vh) / (0.3 * vh)));
 
     // Hero copy: shrink + travel to the sidebar slot (or fade out on narrow screens)
     copy.style.setProperty('--t', t.toFixed(3));
@@ -85,21 +85,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // The name starts flush right and slides to the left edge of the block as it docks
     const nameSlack = headline.clientWidth - headline.firstElementChild.offsetWidth;
     headline.style.transform = `translateX(${(nameSlack * (1 - t)).toFixed(1)}px)`;
-
-    // Work grid fades in as it starts to rise; clickable once the hero has docked
-    const workOpacity = clamp01((y - 0.05 * vh) / (0.12 * vh));
-    work.style.opacity = workOpacity.toFixed(3);
-    work.style.pointerEvents = t >= 0.9 ? '' : 'none';
-    if (!cardsArmed && workOpacity > 0.1) {
-      cardsArmed = true;
-      cards.forEach((card) => cardObserver.observe(card));
-    }
-
-    if (scrollCue) {
-      const cueOpacity = 1 - clamp01(y / (0.1 * vh));
-      scrollCue.style.opacity = cueOpacity.toFixed(3);
-      scrollCue.style.visibility = cueOpacity === 0 ? 'hidden' : '';
-    }
   }
 
   let ticking = false;

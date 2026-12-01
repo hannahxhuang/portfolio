@@ -534,7 +534,8 @@ a {
 }
 
 /* ---- hero copy ---- */
-#dive { height: 160vh; }
+/* the work grid starts at 66% of the first screen */
+#dive { height: calc(166svh - var(--dock-top)); }
 
 .home .hero {
   --S: clamp(36px, 5vw, 68px);
@@ -625,42 +626,17 @@ a {
 #heroLinks a { display: flex; }
 #heroLinks a:hover { color: var(--color-text); }
 
-/* ---- scroll cue: bottom right, clear of the edges ---- */
-.scroll-cue {
-  position: fixed;
-  z-index: 30;
-  right: clamp(28px, 6vw, 96px);
-  bottom: clamp(32px, 7vh, 72px);
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 0.9rem;
-  color: var(--color-text-muted);
-  transition: color 0.2s ease;
-}
-
-.scroll-cue:hover { color: var(--color-text); }
-
-@keyframes cueBob {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(5px); }
-}
-
-.scroll-cue-arrow { display: inline-block; animation: cueBob 1.8s ease-in-out infinite; }
-
 /* ---- work: slides up under the hero, sidebar slot on the left ---- */
 .home #work {
   position: relative;
   z-index: 20;
-  margin-top: calc(-100vh + var(--dock-top));
+  margin-top: calc(-100svh + var(--dock-top));
   scroll-margin-top: var(--dock-top);
   padding: 0 var(--gutter) clamp(48px, 9vh, 110px);
   display: grid;
   grid-template-columns: minmax(150px, 0.4fr) 3.32fr;
   column-gap: clamp(20px, 2.6vw, 44px);
 }
-
-.js .home #work { opacity: 0; }
 
 #introSlot { position: sticky; top: var(--dock-top); align-self: start; height: 1px; }
 
@@ -688,7 +664,7 @@ a {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  #heroCopy > * > span, .scroll-cue-arrow { animation: none; }
+  #heroCopy > * > span { animation: none; }
   .js .home .work-card { transform: none; filter: none; transition: opacity 0.3s ease; }
 }
 
