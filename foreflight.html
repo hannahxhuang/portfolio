@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ForeFlight · Hannah Huang</title>
+  <link rel="stylesheet" href="css/style.css?v=202611301758" />
+  <link rel="stylesheet" href="css/case-study.css?v=202611301758" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet" />
+</head>
+<body class="case-study-page cs">
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav-inner">
+      <a href="index.html#home" class="site-nav-logo" aria-label="Hannah Huang — back to home">hannah huang</a>
+      <div class="site-nav-links">
+        <a href="index.html#work">Work</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <aside class="case-progress" aria-label="Case study section progress">
+    <nav class="case-progress-links">
+      <a class="is-active" href="#overview">Overview</a>
+      <a href="#context">Context</a>
+      <a href="#research">Research</a>
+      <a href="#findings">Findings</a>
+      <a href="#direction">Direction</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#reflection">Outcome</a>
+    </nav>
+  </aside>
+
+  <main class="case-study-main">
+
+    <!-- ============ OVERVIEW ============ -->
+    <section class="cs-section" id="overview">
+      <div class="cs-wrap cs-hero">
+        <div class="cs-hero-media" data-animate>
+          <div class="loop-device loop-device--ipad"><div class="loop loop--ipad"><img class="is-on" data-tap="21.5,17.6" src="assets/foreflight/screens/browse.jpg" width="1668" height="2388" alt="The redesigned Events feature in ForeFlight on iPad, from browsing and filtering events to attendee profiles and saved events." /><img data-tap="41,46.4" src="assets/foreflight/screens/filter-collapsed.jpg" width="1668" height="2388" alt="" /><img data-tap="41,80.6" src="assets/foreflight/screens/filter-professional.jpg" width="1668" height="2388" alt="" /><img data-tap="41.8,10" src="assets/foreflight/screens/filter-casual.jpg" width="1668" height="2388" alt="" /><img data-tap="60,72" src="assets/foreflight/screens/event-details.jpg" width="1668" height="2388" alt="" /><img data-tap="94.5,8.2" src="assets/foreflight/screens/event-attendees.jpg" width="1668" height="2388" alt="" /><img src="assets/foreflight/screens/profile.jpg" width="1668" height="2388" alt="" /><img data-tap="33,17.9" src="assets/foreflight/screens/your-events-registered.jpg" width="1668" height="2388" alt="" /><img data-tap="53.5,17.9" src="assets/foreflight/screens/your-events-saved-one.jpg" width="1668" height="2388" alt="" /><img data-tap="12.4,17.9" src="assets/foreflight/screens/your-events-recommended.jpg" width="1668" height="2388" alt="" /><span class="loop-tap" aria-hidden="true"></span></div></div>
+        </div>
+        <div>
+          <p class="cs-tag" data-animate><strong>HCDE Bachelor's Capstone × Jeppesen ForeFlight</strong> · End-to-end product design</p>
+          <h1 class="cs-title" data-animate style="--delay:.08s">Jeppesen ForeFlight</h1>
+          <p class="cs-summary" data-animate style="--delay:.16s">A feature that centralizes aviation events, previously scattered and hard to find, to support the in-person networking pilots say carries more weight than digital connections for career growth. Built into the iPad workflow pilots use for flight planning, it reimagines an underutilized events feature in the ForeFlight app. I led the survey and interviews, designed the usability tests, and carried the findings into the interactive prototype.</p>
+          <div class="cs-actions" data-animate style="--delay:.24s">
+            <a class="cs-btn cs-btn--solid" href="#prototype">See the prototype <span aria-hidden="true">↓</span></a>
+            <a class="cs-btn" href="#research">Read the research <span aria-hidden="true">↓</span></a>
+          </div>
+          <dl class="cs-meta" data-animate style="--delay:.32s; margin-top: var(--space-4);">
+            <div><dt>My Role</dt><dd>UX Research Lead, Product Designer</dd></div>
+            <div><dt>Timeline</dt><dd>January – June 2026</dd></div>
+            <div><dt>Team</dt><dd>4 · HCDE Capstone × Jeppesen ForeFlight</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTEXT ============ -->
+    <section class="cs-section" id="context">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Context</p>
+        <div class="cs-prose" data-animate>
+          <p>ForeFlight is aviation software embedded in the daily workflows of pilots outside the major airlines and the military. Among them flight instructors, firefighting crews, and pilots working toward a full-time flying career use the tool daily to plan flights, read charts, and track weather. ForeFlight wanted to explore how pilots might utilize the platform beyond flight planning, specifically expanding into professional development. From there, the HCDE Capstone team framed the design question.</p>
+        </div>
+        <h2 class="cs-statement" data-animate style="margin-top: var(--space-4);">How might ForeFlight support professional networking and job discovery for pilots, learning from their existing social behaviors?</h2>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section class="cs-section" id="research">
+      <div class="cs-wrap">
+        <h2 class="cs-statement" data-animate>Six months of research with ForeFlight pilot users</h2>
+        <div class="cs-prose cs-lead" data-animate>
+          <p>Centering the design on events was not the first idea. It followed months of studying how networking happens between pilots at different career stages, then iterating on how that behavior could live inside a tool built for flight planning.</p>
+        </div>
+
+        <div class="cs-stats">
+          <div data-animate><p class="cs-stat-number" data-count="40">40</p><p class="cs-stat-label">survey respondents</p></div>
+          <div data-animate style="--delay:.08s"><p class="cs-stat-number" data-count="7">7</p><p class="cs-stat-label">semi-structured interviews</p></div>
+          <div data-animate style="--delay:.16s"><p class="cs-stat-number" data-count="6">6</p><p class="cs-stat-label">usability tests</p></div>
+          <div data-animate style="--delay:.24s"><p class="cs-stat-number" data-count="12">12</p><p class="cs-stat-label">alignments with ForeFlight's UX team</p></div>
+        </div>
+
+        <div class="cs-prose" data-animate>
+          <p>As research lead, I combined desk research with hands-on time inside the ForeFlight app to understand pilot workflows and the existing networking landscape. A survey of 40 pilots scoped how they network and search for jobs online, and segmented participants by career stage for seven semi-structured interviews, where participants shared their experiences navigating professional opportunities and where ForeFlight could fit into the process.</p>
+        </div>
+
+        <figure class="cs-figure" data-animate>
+          <!-- The team's affinity board rebuilt as sticky notes on a whiteboard: every note, heading and grouping read from the Figma screenshots -->
+          <a class="cs-frame cs-board" href="assets/foreflight/process/affinity-wall.jpg" target="_blank" rel="noopener" aria-label="Open the affinity diagram at full size">
+            <img src="assets/foreflight/process/affinity-wall-web.jpg" width="4200" height="2388" loading="lazy" alt="Affinity diagram shown as a whiteboard wall: about 185 sticky notes from pilot interviews under pink group headings and green theme statements, with marker loops drawn around each group." />
+          </a>
+          <figcaption>Affinity diagramming of hundreds of codes and observations from interviews, clustered into nine themes</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ FINDINGS ============ -->
+    <section class="cs-section" id="findings">
+      <div class="cs-wrap">
+        <h2 class="cs-statement" data-animate>Pilots’ careers rely on organic, offline connections</h2>
+        <div class="cs-prose cs-lead" data-animate>
+          <p>The survey found that more than half rely on word-of-mouth to find opportunities, and only 7.5% are fully satisfied with their current digital tools. The interviews gave the numbers their detail.</p>
+        </div>
+
+        <ol class="cs-insights">
+          <li class="cs-insight" data-animate>
+            <div class="cs-insight-art cs-tile" role="img" aria-label="3 of 40 surveyed pilots were fully satisfied with their current digital tools."><div class="cs-tile-dots"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p><b>3 of 40</b> surveyed pilots were fully satisfied with their current digital tools.</p></div>
+            <p class="cs-insight-index">Finding 1</p>
+            <h3 class="cs-insight-title">Digital tools open the door.</h3>
+            <p>But in-person builds trust that actually gets pilots opportunities.</p>
+          </li>
+
+          <li class="cs-insight" data-animate style="--delay:.1s">
+            <div class="cs-insight-art cs-tile cs-tile--list" role="img" aria-label="Where pilots look for opportunities: Facebook groups, LinkedIn, BeechTalk, flight schools, and word of mouth."><span><svg class="cs-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0866FF" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span><b>Corporate Aviation Pilot Job Listings</b><i>Public group · 7.9K members</i></span></span><span><svg class="cs-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0866FF" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span><b>Flights Above The Pacific Northwest</b><i>Private group · 20.7K members</i></span></span><span><svg class="cs-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><b>LinkedIn</b></span><span><b>BeechTalk, flight schools, word of mouth</b></span></div>
+            <p class="cs-insight-index">Finding 2</p>
+            <h3 class="cs-insight-title">Networking opportunities are fragmented.</h3>
+            <p>Existing platforms are inefficient without aviation-specific context.</p>
+          </li>
+
+          <li class="cs-insight" data-animate style="--delay:.2s">
+            <div class="cs-insight-art cs-tile cs-tile--screen"><img src="assets/foreflight/screens/home.jpg" width="1668" height="2388" loading="lazy" alt="ForeFlight’s flight map on iPad, the core tool pilots use in flight." /></div>
+            <p class="cs-insight-index">Finding 3</p>
+            <h3 class="cs-insight-title">New features can not disrupt core flight tools.</h3>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ DIRECTION ============ -->
+    <section class="cs-section" id="direction">
+      <div class="cs-wrap">
+        <h2 class="cs-statement" data-animate>Instead of replicating networking online, <span class="cs-statement-light">a feature that facilitates in&#8209;person connections.</span></h2>
+        <div class="cs-prose cs-lead" data-animate>
+          <p>The team ideated and evaluated thirty-two concepts, and converged on ForeFlight's underutilized Events feature.</p>
+        </div>
+
+        <div class="cs-split" data-animate>
+          <figure><div class="cs-device"><img src="assets/foreflight/process/current-events.jpg" width="1390" height="2000" loading="lazy" alt="The existing ForeFlight Events screen: a plain list of third-party event listings beside the map, under the Discover tab." /></div><figcaption>Current ForeFlight Events screen</figcaption></figure>
+          <div><h3 class="cs-decision-title">Current</h3><p>The existing feature aggregates third-party listings, but displays them as static details only.</p><h3 class="cs-decision-title">From research to wireframes</h3><p>To translate the research into low-fi wireframes, we mapped a user flow grounded in a persona and journey map representing pilots new to the industry and identifying where the feature could support pilots in building professional connections.</p></div>
+          <figure><div class="cs-square"><a href="assets/foreflight/process/sketch-5.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/sketch-5.jpg" width="1500" height="881" loading="lazy" alt="Whiteboard concept sketches" /></a><a href="assets/foreflight/process/sketch-3.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/sketch-3.jpg" width="1500" height="1098" loading="lazy" alt="Whiteboard concept sketches" /></a><a href="assets/foreflight/process/sketch-1.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/sketch-1.jpg" width="1500" height="1143" loading="lazy" alt="Whiteboard concept sketches" /></a><a href="assets/foreflight/process/sketch-2.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/sketch-2.jpg" width="1500" height="994" loading="lazy" alt="Whiteboard concept sketches" /></a><a href="assets/foreflight/process/sketch-4.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/sketch-4.jpg" width="1500" height="1066" loading="lazy" alt="Whiteboard concept sketches" /></a><a href="assets/foreflight/process/lofi-main-events.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/lofi-main-events.jpg" width="1024" height="1366" loading="lazy" alt="Low-fidelity iPad frame" /></a><a href="assets/foreflight/process/lofi-filters.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/lofi-filters.jpg" width="1024" height="1366" loading="lazy" alt="Low-fidelity iPad frame" /></a><a href="assets/foreflight/process/lofi-event-page.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/lofi-event-page.jpg" width="1024" height="1366" loading="lazy" alt="Low-fidelity iPad frame" /></a><a href="assets/foreflight/process/lofi-your-events.jpg" target="_blank" rel="noopener"><img src="assets/foreflight/process/lofi-your-events.jpg" width="1024" height="1366" loading="lazy" alt="Low-fidelity iPad frame" /></a></div><figcaption>Concept sketches and low-fi frames</figcaption></figure>
+        </div>
+
+
+        <!-- One board for the whole ideation process: persona, journey map, user flow, then sketches and low-fi screens -->
+        <figure class="cs-figure" data-animate>
+          <div class="cs-process">
+
+            <section class="cs-process-row cs-persona" aria-label="Persona">
+              <p class="cs-process-label">Persona</p>
+              <div class="cs-persona-body">
+                <img src="assets/foreflight/process/persona-olivia.jpg" width="527" height="398" loading="lazy" alt="" />
+                <div>
+                  <p class="cs-persona-name">Olivia, 25</p>
+                  <p class="cs-persona-role">General aviation pilot · Seattle, WA</p>
+                </div>
+                <ul class="cs-persona-tags">
+                  <li>~350 flight hours</li><li>Commercial Pilot Certificate</li><li>Instrument Rating</li>
+                </ul>
+                <dl class="cs-persona-facts">
+                  <div><dt>About</dt><dd>Recently completed her primary flight training. Since relocating, she lacks a broader network in her local community and is trying to secure entry-level flying opportunities.</dd></div>
+                  <div><dt>Goals</dt><dd>Attend local, in-person aviation networking events, find flying opportunities and jobs, and build a local reputation with experienced pilots.</dd></div>
+                  <div><dt>Pain points</dt><dd>Navigates a fragmented networking landscape, often does not hear about events, and sees low return from digital job boards.</dd></div>
+                </dl>
+              </div>
+            </section>
+
+            <section class="cs-process-row cs-process-row--stack" aria-label="Journey map">
+              <p class="cs-process-label">Journey map</p>
+              <div class="cs-journey-wrap">
+                <div class="cs-journey" role="group" aria-label="Journey map for Olivia across six stages">
+                  <div class="cs-journey-row cs-journey-row--head"><div class="cs-journey-label"></div><div class="cs-journey-stage">Beginning aviation journey</div><div class="cs-journey-stage">Trying to build network using existing platforms</div><div class="cs-journey-stage">Explores in-person events through ForeFlight</div><div class="cs-journey-stage">RSVPing for event</div><div class="cs-journey-stage">In-person networking</div><div class="cs-journey-stage">Expanding her network</div></div>
+                  <div class="cs-journey-row cs-journey-row--mood">
+                    <div class="cs-journey-label"><span>Happy</span><span>Neutral</span><span>Unhappy</span></div>
+                    <svg class="cs-journey-chart" viewBox="0 0 600 100" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="cs-journey-grid" d="M0 18h600M0 50h600M0 82h600"/>
+                      <polyline class="cs-journey-line" points="50,18 150,82 250,18 350,18 450,50 550,18"/>
+                    </svg>
+                    <div class="cs-journey-dots" role="img" aria-label="Mood by stage: happy, unhappy, happy, happy, neutral, happy.">
+                      <i style="--x:8.333%;--y:18%"></i><i class="is-low" style="--x:25%;--y:82%"></i><i style="--x:41.667%;--y:18%"></i><i style="--x:58.333%;--y:18%"></i><i style="--x:75%;--y:50%"></i><i style="--x:91.667%;--y:18%"></i>
+                    </div>
+                  </div>
+                  <div class="cs-journey-row"><div class="cs-journey-label">Experience</div><div class="cs-journey-cell"><ul><li>Excited to begin her journey in the aviation industry</li><li>Wants to connect with more pilots</li><li>Seeking in-person events for professional opportunities and networking</li></ul></div><div class="cs-journey-cell"><ul><li>Feels barrier to entry in the industry → struggling to create connections</li><li>Joins Facebook aviation groups to be informed of upcoming events, but usually finds out about them after they’ve happened</li></ul></div><div class="cs-journey-cell"><ul><li>Looks through ForeFlight app and is able to find the feature that allows her to find events near her</li><li>Able to filter events based on her interests and what she’s looking for</li></ul></div><div class="cs-journey-cell"><ul><li>She’s able to RSVP and get an idea of who is attending</li><li>Adds event to her Google Calendar to remember the details of the event</li><li>She attends the event and is able to meet new pilots and expand her network</li></ul></div><div class="cs-journey-cell"><ul><li>She connects with them through an external platform (e.g. Messages)</li><li>They are able to create events/in-person meetups to give each other advice/find opportunities together</li></ul></div><div class="cs-journey-cell"><ul><li>As she attends more events that she finds through the ForeFlight feature, she is able to expand her network much easier than she was previously able to</li><li>Some of the people in her network are able to introduce her to new professional opportunities and provide her with guidance</li></ul></div></div>
+                  <div class="cs-journey-row"><div class="cs-journey-label">User activity</div><div class="cs-journey-cell"><ul><li>Starts looking around for mentors, both in-person and online</li></ul></div><div class="cs-journey-cell"><ul><li>Looks for in-person events online, through professional networking platforms or word-of-mouth</li></ul></div><div class="cs-journey-cell"><ul><li>Filtering and sorting events</li></ul></div><div class="cs-journey-cell"><ul><li>RSVPs for event</li><li>Attends event &amp; builds connections with pilots</li></ul></div><div class="cs-journey-cell"><ul><li>Continues meeting up and maintaining contact with the connections she formed at the events she’s attended</li></ul></div><div class="cs-journey-cell"><ul><li>Continues to attend events found through ForeFlight events feature and expand her network</li></ul></div></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="cs-process-row cs-process-row--stack" aria-label="User flow">
+              <p class="cs-process-label">User flow</p>
+              <ol class="cs-flow4" aria-label="User flow in four steps">
+                <li><h4>Open Events</h4><ul><li><b>Home page</b><span>Tap the menu icon</span></li><li><b>Menu</b><span>Scroll and tap “Events”</span></li><li><b>Main Events page</b></li></ul></li>
+                <li><h4>Find an event</h4><ul><li><b>Filters</b><span>Tags, distance, date, day of week</span></li><li><b>Sort by</b><span>Recommended, distance, closest date, most RSVPed</span></li><li><b>Search bar</b></li><li><b>Summary Events page</b><span>Upcoming RSVPs first, then saved and attended, then past</span></li></ul></li>
+                <li><h4>Decide</h4><ul><li><b>Individual Event page</b><span>From an event card or a map pin</span></li><li><b>Details</b><span>Date and time, type and description, attendee number, desired attendee type, tags</span></li></ul></li>
+                <li><h4>Act</h4><ul><li><b>Save event</b><span>Confirmation</span></li><li><b>Share event</b><span>iOS share overlay</span></li><li><b>Add to calendar</b><span>iOS or Google Calendar overlay</span></li><li><b>RSVP</b><span>RSVP page</span></li></ul></li>
+              </ol>
+            </section>
+
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ PROTOTYPE ============ -->
+    <section class="cs-section" id="prototype">
+      <div class="cs-wrap">
+        <h2 class="cs-statement cs-statement--caps" data-animate>The Prototype</h2>
+        <div class="cs-prose cs-lead" data-animate>
+          <p>I designed six usability sessions across five tasks on the mid-fi designs and presented the findings to ForeFlight's UX team. I incorporated their feedback into the final prototype within the app's design system, matching pilots' existing mental models and integrating with the rest of the ForeFlight ecosystem. The new Events feature has a clear entry point for discovery and stays distinct from ForeFlight's flight tools.</p>
+        </div>
+      </div>
+
+      <div class="cs-reel-wrap" data-animate>
+        <ul class="cs-reel" tabindex="0" aria-label="Prototype features — scroll sideways">
+          <li class="cs-reel-slide" aria-label="1 of 5: Browse">
+            <div class="cs-reel-copy">
+              <p class="cs-feature-index">01</p>
+              <h3 class="cs-reel-title">Browse</h3>
+              <p>An integrated map and aviation-specific filters for effective search. Events are tagged Professional or Casual, a distinction pilots draw mentally when deciding which to attend.</p>
+            </div>
+            <div class="cs-reel-screen">
+              <div class="cs-device"><div class="cs-loop">
+                <img class="is-on" data-tap="21.5,17.6" src="assets/foreflight/screens/browse.jpg" width="1668" height="2388" loading="lazy" alt="Events list beside a map of pins, one per event." />
+                <img data-tap="41,46.4" src="assets/foreflight/screens/filter-collapsed.jpg" width="1668" height="2388" loading="lazy" alt="Filter panel with location, date, event type and cost." />
+                <img data-tap="41,80.6" src="assets/foreflight/screens/filter-professional.jpg" width="1668" height="2388" loading="lazy" alt="Professional event types expanded into a checklist." />
+                <img data-tap="41.8,10" src="assets/foreflight/screens/filter-casual.jpg" width="1668" height="2388" loading="lazy" alt="Casual event types expanded: airshow, fly-in, pancake breakfast, social gathering and more." />
+                <span class="cs-tap" aria-hidden="true"></span>
+              </div></div>
+            </div>
+          </li>
+          <li class="cs-reel-slide" aria-label="2 of 5: Networking">
+            <div class="cs-reel-copy">
+              <p class="cs-feature-index">02</p>
+              <h3 class="cs-reel-title">Networking</h3>
+              <p>See who else has registered for an event and connect with them off-platform. Attendees control how much professional information they share per event.</p>
+            </div>
+            <div class="cs-reel-screen">
+              <div class="cs-device"><div class="cs-loop">
+                <img class="is-on" data-tap="60,72" src="assets/foreflight/screens/event-details.jpg" width="1668" height="2388" loading="lazy" alt="Event details for EAA Airventure 2026 with a preview of the attendee list." />
+                <img data-tap="94.5,8.2" src="assets/foreflight/screens/event-attendees.jpg" width="1668" height="2388" loading="lazy" alt="The attendee list expanded: 450 attendees with each pilot's hours and home airport." />
+                <img src="assets/foreflight/screens/profile.jpg" width="1668" height="2388" loading="lazy" alt="Event profile: optional name, pilot rating, hours, home base and social links, each with its own toggle." />
+                <span class="cs-tap" aria-hidden="true"></span>
+              </div></div>
+            </div>
+          </li>
+          <li class="cs-reel-slide" aria-label="3 of 5: Consolidate">
+            <div class="cs-reel-copy">
+              <p class="cs-feature-index">03</p>
+              <h3 class="cs-reel-title">Consolidate</h3>
+              <p>All saved and registered events live in one place, synced to the pilot’s device.</p>
+            </div>
+            <div class="cs-reel-screen">
+              <div class="cs-device"><div class="cs-loop">
+                <img class="is-on" data-tap="33,17.9" src="assets/foreflight/screens/your-events-registered.jpg" width="1668" height="2388" loading="lazy" alt="Your Events, Registered tab." />
+                <img data-tap="53.5,17.9" src="assets/foreflight/screens/your-events-saved-one.jpg" width="1668" height="2388" loading="lazy" alt="Your Events, Saved tab, with one saved event." />
+                <img data-tap="12.4,17.9" src="assets/foreflight/screens/your-events-recommended.jpg" width="1668" height="2388" loading="lazy" alt="Your Events, Recommended tab." />
+                <span class="cs-tap" aria-hidden="true"></span>
+              </div></div>
+            </div>
+          </li>
+          <li class="cs-reel-slide" aria-label="4 of 5: Personalize">
+            <div class="cs-reel-copy">
+              <p class="cs-feature-index">04</p>
+              <h3 class="cs-reel-title">Personalize</h3>
+              <p>Support passive discovery of events through notification toggles users are already familiar with. Notifications disable automatically during flight.</p>
+            </div>
+            <div class="cs-reel-screen">
+              <div class="cs-device"><div class="cs-loop">
+                <img class="is-on" data-tap="93.9,16.1" src="assets/foreflight/screens/browse.jpg" width="1668" height="2388" loading="lazy" alt="Events list with the bell button at the top right." />
+                <img data-tap="79,18" src="assets/foreflight/screens/notifications-list.jpg" width="1668" height="2388" loading="lazy" alt="Notifications panel listing recommended and nearby events, with a Preferences button." />
+                <img data-tap="88,28.3" src="assets/foreflight/screens/notifications-a.jpg" width="1668" height="2388" loading="lazy" alt="Event Notifications preferences: a toggle for each professional and casual event type." />
+                <img data-tap="88,36.9" src="assets/foreflight/screens/notifications-a.jpg" width="1668" height="2388" loading="lazy" alt="" />
+                <img data-tap="90,19.1" src="assets/foreflight/screens/notifications-a.jpg" width="1668" height="2388" loading="lazy" alt="" />
+                <img src="assets/foreflight/screens/notifications-b.jpg" width="1668" height="2388" loading="lazy" alt="Event Location: a toggle for each state." />
+                <span class="cs-tap" aria-hidden="true"></span>
+              </div></div>
+            </div>
+          </li>
+          <li class="cs-reel-slide" aria-label="5 of 5: Stay out of the Cockpit">
+            <div class="cs-reel-copy">
+              <p class="cs-feature-index">05</p>
+              <h3 class="cs-reel-title">Stay out of the Cockpit</h3>
+              <p>Extract Events from Discover tab to align with pilots’ mental models</p>
+            </div>
+            <div class="cs-reel-screen">
+              <div class="cs-device"><div class="cs-loop">
+                <img class="is-on" data-tap="92.8,96.4" src="assets/foreflight/screens/home.jpg" width="1668" height="2388" loading="lazy" alt="ForeFlight's in-flight map." />
+                <img data-tap="82.8,57.2" data-labels="1" data-hold="4200" src="assets/foreflight/screens/home-sidebar.jpg" width="1668" height="2388" loading="lazy" alt="The More sidebar open: flight tools in one group, and Events in a separate group below." />
+                <div class="cs-loop-labels" aria-hidden="true">
+                  <span style="--from:18%;--to:50%;--d:.25s">In-flight tools</span>
+                  <span style="--from:52.5%;--to:73.5%;--d:.9s">Ground use</span>
+                </div>
+                <span class="cs-tap" aria-hidden="true"></span>
+              </div></div>
+            </div>
+          </li>
+        </ul>
+        <div class="cs-reel-nav">
+          <button type="button" class="cs-reel-btn" data-dir="-1" aria-label="Previous feature">←</button>
+          <button type="button" class="cs-reel-btn" data-dir="1" aria-label="Next feature">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REFLECTION ============ -->
+    <section class="cs-section" id="reflection">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Outcome and next steps</p>
+        <h2 class="cs-statement" data-animate>A feature built on how pilots already connect</h2>
+        <div class="cs-prose" data-animate>
+          <p>The feature was presented to the UX team at ForeFlight, and to a broader audience of industry judges at the Capstone Showcase. Aviation is hard to get into without an established network, and the early instinct was to design something closer to LinkedIn for pilots. By following the data, I was able to lead my team to expand on a feature that mattered more to the users.</p>
+          <p>Working across an interdisciplinary team, I translated qualitative research into concrete design decisions, then learned to extend ForeFlight’s existing design system where the research called for it.</p>
+          <p>If given more time, the next steps would be further rounds of usability testing and iteration on the high-fidelity prototype, and focus groups that compare how pilots at different career stages would use the feature.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT PROJECT ============ -->
+    <section class="cs-section cs-next">
+      <div class="cs-wrap" data-animate>
+        <p class="cs-eyebrow">Next project</p>
+        <a href="escooter-mount.html">E-Scooter Phone Mount <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Made by Hannah Huang © 2026</p>
+    <div class="site-footer-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#work">Work</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=202611301758"></script>
+  <script src="js/case-study.js?v=202611301758"></script>
+  <script src="js/loop.js?v=202611301758"></script>
+</body>
+</html>

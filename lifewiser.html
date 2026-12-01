@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LifeWise Learning App · Hannah Huang</title>
+  <link rel="stylesheet" href="css/style.css?v=202611301758" />
+  <link rel="stylesheet" href="css/case-study.css?v=202611301758" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet" />
+</head>
+<body class="case-study-page cs">
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav-inner">
+      <a href="index.html#home" class="site-nav-logo" aria-label="Hannah Huang — back to home">hannah huang</a>
+      <div class="site-nav-links">
+        <a href="index.html#work">Work</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <aside class="case-progress" aria-label="Case study section progress">
+    <nav class="case-progress-links">
+      <a class="is-active" href="#overview">Overview</a>
+      <a href="#problem">Problem</a>
+      <a href="#process">Process</a>
+      <a href="#structure">Structure</a>
+      <a href="#app">Final app</a>
+      <a href="#iterations">Iterations</a>
+      <a href="#takeaway">Takeaway</a>
+    </nav>
+  </aside>
+
+  <main class="case-study-main">
+
+    <section class="cs-section" id="overview">
+      <div class="cs-wrap cs-hero">
+        <div class="cs-hero-phones" data-animate><img src="assets/lifewiser/lesson.jpg" width="394" height="864" alt="Lesson screen with a highlighted insurance term." /><img src="assets/lifewiser/home.jpg" width="788" height="1728" alt="Home screen with search and courses." /><img src="assets/lifewiser/rewards.jpg" width="394" height="864" alt="Rewards screen with discount offers." /></div>
+        <div>
+          <p class="cs-tag" data-animate>End-to-end process, from problem framing to a tested high-fidelity prototype</p>
+          <h1 class="cs-title" data-animate style="--delay:.08s">LifeWise Learning App</h1>
+          <p class="cs-summary" data-animate style="--delay:.16s">An in-person session at orientation, followed by a mobile app, that helps international students at the University of Washington understand the health insurance they are required to buy, so they can make informed decisions about care. I contributed across user interviews, information architecture, interaction patterns, prototyping, and usability testing.</p>
+          <div class="cs-actions" data-animate style="--delay:.24s"><a class="cs-btn cs-btn--solid" href="https://youtu.be/nK6usR3uwnw" target="_blank" rel="noopener noreferrer">Watch the demo <span aria-hidden="true">↗</span></a><a class="cs-btn" href="#app">See the final app <span aria-hidden="true">↓</span></a></div>
+          <dl class="cs-meta cs-meta--4" data-animate style="--delay:.32s; margin-top: var(--space-4);">
+            <div><dt>My Role</dt><dd>UX Designer</dd></div>
+            <div><dt>Timeline</dt><dd>January – June 2025</dd></div>
+            <div><dt>Course</dt><dd>Foundations in Human Centered Design and Engineering 302&#8288;–&#8288;303</dd></div>
+            <div><dt>Team</dt><dd>4 · with Annie Chang, Caleb Murillo, and Spriha Sahni</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="problem">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Problem</p>
+        <h2 class="cs-statement" data-animate>How might we support UW undergraduates on the LifeWise ISHIP plan who are hesitant to receive medical care?</h2>
+        <div class="cs-prose" data-animate><p>About 8,000 international students at UW are required to buy the plan. I conducted one of four semi-structured interviews with students who had used it, and the team grouped the responses through affinity diagramming. A competitive analysis of LifeWise, MyChart, Aetna, and UC’s student health platform showed similar issues, including text-heavy content, jargon, and inconsistent navigation.</p></div>
+        <ul class="cs-criteria" data-animate><li><b>Unexpected billing.</b> Students could not tell what care would cost, and some avoided it.</li><li><b>Confusing terminology.</b> Insurance terms were unfamiliar and hard to look up.</li><li><b>Hard-to-find information.</b> Students got lost in the existing app and website.</li></ul>
+      </div>
+    </section>
+
+    <section class="cs-section" id="process">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Process</p>
+        <h2 class="cs-statement" data-animate>From research to one focused direction</h2>
+        <div class="cs-prose" data-animate><p>Three early concepts addressed different points of the care journey, with a symptom checker, an information session, and a cost breakdown. Reviewers raised concerns about the accuracy of cost estimates and the risk of giving medical advice, and valued the educational parts. We narrowed the scope to insurance literacy, with a session at orientation and an app that continues the learning.</p></div><div class="cs-artifacts" data-animate><figure><a href="assets/lifewiser/journey.jpg" target="_blank" rel="noopener"><img src="assets/lifewiser/journey.jpg" width="1901" height="750" loading="lazy" alt="User journey map across six stages of care with clarity, hesitancy, and frustration." /></a><figcaption>User journey map, based on semi-structured interviews with international students</figcaption></figure><figure><a href="assets/lifewiser/userflow.jpg" target="_blank" rel="noopener"><img src="assets/lifewiser/userflow.jpg" width="1410" height="420" loading="lazy" alt="User flow for looking up and saving a term." /></a><figcaption>User flow for searching, filtering, and saving a term</figcaption></figure><figure><a href="assets/lifewiser/wireframes.jpg" target="_blank" rel="noopener"><img src="assets/lifewiser/wireframes.jpg" width="1344" height="610" loading="lazy" alt="Six wireframes of the learning path." /></a><figcaption>Wireframes of the learning path, from browsing to assessment</figcaption></figure></div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="structure">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Information architecture</p>
+        <h2 class="cs-statement" data-animate>Three paths, based on how students group and look for information</h2>
+        <div class="cs-prose" data-animate><p>I used card sorting to group 28 insurance topics in the way students expected, and structured the app around learning a topic, staying motivated, and looking up a term. Modules can be taken in any order. Lessons within a module follow a sequence, since each builds on the one before.</p></div>
+        <figure class="cs-ia" data-animate><p class="cs-ia-root">Home</p><div class="cs-ia-cols"><div><h4>Learn</h4><ul><li>Modules<ul><li>List of lessons with summary, content cards, and assessment</li></ul></li><li>Learning progress</li><li>Collected points</li></ul></div><div><h4>Rewards</h4><ul><li>Available discounts<ul><li>Redeemed discounts</li></ul></li><li>Point status</li></ul></div><div><h4>Glossary</h4><ul><li>Vocabulary<ul><li>Definition</li></ul></li><li>Lesson location</li><li>Search</li><li>Sorting</li></ul></div></div></figure>
+      </div>
+    </section>
+
+    <section class="cs-section" id="app">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Final app</p>
+        <h2 class="cs-statement" data-animate>Learn, earn, and look up</h2>
+      </div>
+      <div class="cs-reel-wrap" data-animate>
+        <ul class="cs-reel cs-reel--phone" tabindex="0" aria-label="Prototype features — scroll sideways">
+          <li class="cs-reel-slide" aria-label="1 of 4: Learn">
+            <div class="cs-reel-copy"><p class="cs-feature-index">01</p><h3 class="cs-reel-title">Learn</h3><p>Short modules combine text, audio, and video. Highlighted terms open a definition, and a knowledge check ends each lesson.</p><p>Following Nielsen’s “recognition rather than recall,” a term is defined where it appears, so students do not have to remember it from another page.</p></div>
+            <div class="cs-reel-screen"><div class="cs-device cs-device--phone"><div class="cs-loop"><img class="is-on" data-tap="49.9,32.4" src="assets/lifewiser/flow/home.jpg" width="792" height="1732" loading="lazy" alt="Home screen with courses." /><img data-tap="49.8,50" src="assets/lifewiser/flow/modules.jpg" width="792" height="1732" loading="lazy" alt="Course with four lessons." /><img data-tap="25.9,43.7" src="assets/lifewiser/flow/lesson.jpg" width="792" height="1732" loading="lazy" alt="Lesson with highlighted terms." /><img data-tap="91.2,7.9" src="assets/lifewiser/flow/lesson_def.jpg" width="792" height="1732" loading="lazy" alt="Definition of Allowed Amount." /><img data-tap="91.2,7.9" src="assets/lifewiser/flow/content.jpg" width="792" height="1732" loading="lazy" alt="Lesson video." /><img data-tap="50,59" src="assets/lifewiser/flow/content_kc.jpg" width="792" height="1732" loading="lazy" alt="Knowledge check introduction." /><img data-tap="50,35.8" src="assets/lifewiser/flow/quiz.jpg" width="792" height="1732" loading="lazy" alt="Quiz question." /><img data-tap="50,61.8" src="assets/lifewiser/flow/quiz_ok.jpg" width="792" height="1732" loading="lazy" alt="Correct answer, plus 10 points." /><img data-hold="500" src="assets/lifewiser/flow/done.jpg" width="792" height="1732" loading="lazy" alt="Lesson completed." /><img data-hold="260" src="assets/lifewiser/flow/done_1.jpg" width="792" height="1732" loading="lazy" alt="Confetti begins." /><img data-hold="260" src="assets/lifewiser/flow/done_2.jpg" width="792" height="1732" loading="lazy" alt="Confetti falls." /><img data-hold="700" src="assets/lifewiser/flow/done_3.jpg" width="792" height="1732" loading="lazy" alt="Confetti across the screen." /><img data-tap="72.8,86" data-hold="700" src="assets/lifewiser/flow/done_4.jpg" width="792" height="1732" loading="lazy" alt="Confetti settling." /><span class="cs-tap" aria-hidden="true"></span></div></div></div>
+          </li>
+          <li class="cs-reel-slide" aria-label="2 of 4: Rewards">
+            <div class="cs-reel-copy"><p class="cs-feature-index">02</p><h3 class="cs-reel-title">Rewards</h3><p>Points from knowledge checks are exchanged for everyday discounts, from pharmacies to gyms and food.</p><p>In testing, students said they would otherwise open the app only before an appointment. Points required and points held are shown together at each step.</p></div>
+            <div class="cs-reel-screen"><div class="cs-device cs-device--phone"><div class="cs-loop"><img class="is-on" data-tap="49.9,40.9" src="assets/lifewiser/flow/rewards.jpg" width="792" height="1732" loading="lazy" alt="Discount offers." /><img data-tap="50.2,84.8" src="assets/lifewiser/flow/cvs.jpg" width="792" height="1732" loading="lazy" alt="CVS offer details." /><img data-tap="50,84.9" src="assets/lifewiser/flow/redeem.jpg" width="792" height="1732" loading="lazy" alt="Redeeming instructions." /><img data-tap="49.8,65.8" src="assets/lifewiser/flow/confirm.jpg" width="792" height="1732" loading="lazy" alt="Discount claimed with barcode." /><img data-tap="50,61.8" src="assets/lifewiser/flow/claimed.jpg" width="792" height="1732" loading="lazy" alt="Claimed rewards." /><img data-tap="82.8,35" src="assets/lifewiser/flow/barcode.jpg" width="792" height="1732" loading="lazy" alt="Discount code to scan in store." /><span class="cs-tap" aria-hidden="true"></span></div></div></div>
+          </li>
+          <li class="cs-reel-slide" aria-label="3 of 4: Glossary">
+            <div class="cs-reel-copy"><p class="cs-feature-index">03</p><h3 class="cs-reel-title">Glossary</h3><p>Terms are grouped by module and lesson. Each can be saved, reviewed as a card, and traced back to its lesson.</p><p>Testing showed that a progress bar here had no clear meaning, so each module now lists its number of lessons and terms.</p></div>
+            <div class="cs-reel-screen"><div class="cs-device cs-device--phone"><div class="cs-loop"><img class="is-on" data-tap="50,28.8" src="assets/lifewiser/flow/glossary.jpg" width="792" height="1732" loading="lazy" alt="Glossary by module." /><img data-tap="19.7,34.7" src="assets/lifewiser/flow/gmod.jpg" width="792" height="1732" loading="lazy" alt="Terms grouped by lesson." /><img data-tap="87.9,40" src="assets/lifewiser/flow/term.jpg" width="792" height="1732" loading="lazy" alt="Term card with definition." /><span class="cs-tap" aria-hidden="true"></span></div></div></div>
+          </li>
+          <li class="cs-reel-slide" aria-label="4 of 4: Search">
+            <div class="cs-reel-copy"><p class="cs-feature-index">04</p><h3 class="cs-reel-title">Search</h3><p>A term heard at an appointment can be searched, read, and linked to the lesson that explains it.</p><p>Students expected to use the app most when they had a specific question, so a term had to be reachable without opening a lesson.</p></div>
+            <div class="cs-reel-screen"><div class="cs-device cs-device--phone"><div class="cs-loop"><img class="is-on" data-tap="50,13" data-hold="1400" src="assets/lifewiser/flow/glossary.jpg" width="792" height="1732" loading="lazy" alt="Glossary with search field." /><img data-tap="50,13" data-hold="1200" src="assets/lifewiser/flow/search1.jpg" width="792" height="1732" loading="lazy" alt="Empty search with keyboard." /><img data-tap="89,88.5" src="assets/lifewiser/flow/search2.jpg" width="792" height="1732" loading="lazy" alt="Search for explanation of benefits." /><img data-tap="50,84" src="assets/lifewiser/flow/eob.jpg" width="792" height="1732" loading="lazy" alt="Definition of explanation of benefits." /><span class="cs-tap" aria-hidden="true"></span></div></div></div>
+          </li>
+        </ul>
+        <div class="cs-reel-nav">
+          <button type="button" class="cs-reel-btn" data-dir="-1" aria-label="Previous feature">←</button>
+          <button type="button" class="cs-reel-btn" data-dir="1" aria-label="Next feature">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="iterations">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Iterations</p>
+        <h2 class="cs-statement" data-animate>Feedback that changed the prototype</h2>
+        <div class="cs-prose" data-animate><p>The prototype was revised after two rounds of testing with three international undergraduates each, and a review with an industry expert.</p></div><div class="cs-ba-set" data-animate><div class="cs-ba"><div><img src="assets/lifewiser/n-lmod.jpg" width="394" height="864" loading="lazy" alt="Low-fidelity module page with roadmap." style="--ar:0.456" /><span aria-hidden="true">→</span><img src="assets/lifewiser/n-mmod.jpg" width="394" height="864" loading="lazy" alt="Mid-fidelity module page with ordered list." style="--ar:0.456" /></div><dl><div><dt>Module page · feedback</dt><dd>Students could not tell that lessons follow an order.</dd></div><div><dt>Change</dt><dd>Replaced the roadmap with a vertical list and lock icons.</dd></div></dl></div><div class="cs-ba"><div><img src="assets/lifewiser/mhome.jpg" width="394" height="864" loading="lazy" alt="Mid-fidelity home." style="--ar:0.456" /><span aria-hidden="true">→</span><img src="assets/lifewiser/home.jpg" width="788" height="1728" loading="lazy" alt="High-fidelity home." style="--ar:0.456" /></div><dl><div><dt>Home · feedback</dt><dd>Progress was misread, and search covered only vocabulary.</dd></div><div><dt>Change</dt><dd>Removed “Continue Learning,” showed lessons completed on every course, and added one search for the whole app.</dd></div></dl></div><div class="cs-ba"><div><img src="assets/lifewiser/n-mgl.jpg" width="394" height="864" loading="lazy" alt="Mid-fidelity glossary." style="--ar:0.456" /><span aria-hidden="true">→</span><img src="assets/lifewiser/n-hgl.jpg" width="394" height="864" loading="lazy" alt="High-fidelity glossary." style="--ar:0.456" /></div><dl><div><dt>Glossary · feedback</dt><dd>The progress bar had no clear meaning, and terms were hard to find.</dd></div><div><dt>Change</dt><dd>Removed the bar and listed the number of lessons and terms in each module.</dd></div></dl></div></div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="takeaway">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Takeaway</p>
+        <h2 class="cs-statement" data-animate>Depth in one problem over breadth across the system</h2>
+        <div class="cs-prose" data-animate><p>Narrowing three concepts to one was the hardest decision. Focusing on literacy, instead of healthcare as a whole, gave us a problem we could test within two quarters. The project also taught me to be more careful with rewards and prompts, and with how interface choices affect a student’s agency, access, and trust. The next step would be to test whether students answer a coverage question faster in the app than on the LifeWise website.</p></div>
+      </div>
+    </section>
+
+    <section class="cs-section cs-next">
+      <div class="cs-wrap" data-animate>
+        <p class="cs-eyebrow">Next project</p>
+        <a href="foreflight.html">Jeppesen ForeFlight <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Made by Hannah Huang © 2026</p>
+    <div class="site-footer-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#work">Work</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=202611301758"></script>
+  <script src="js/case-study.js?v=202611301758"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Scooter Phone Mount · Hannah Huang</title>
+  <link rel="stylesheet" href="css/style.css?v=202611301758" />
+  <link rel="stylesheet" href="css/case-study.css?v=202611301758" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet" />
+</head>
+<body class="case-study-page cs">
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav-inner">
+      <a href="index.html#home" class="site-nav-logo" aria-label="Hannah Huang — back to home">hannah huang</a>
+      <div class="site-nav-links">
+        <a href="index.html#work">Work</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <aside class="case-progress" aria-label="Case study section progress">
+    <nav class="case-progress-links">
+      <a class="is-active" href="#overview">Overview</a>
+      <a href="#problem">Problem</a>
+      <a href="#approach">Approach</a>
+      <a href="#decisions">Decisions</a>
+      <a href="#evaluation">Evaluation</a>
+      <a href="#next">Next steps</a>
+      <a href="#reflection">Reflection</a>
+    </nav>
+  </aside>
+
+  <main class="case-study-main">
+
+    <!-- ============ OVERVIEW ============ -->
+    <section class="cs-section" id="overview">
+      <div class="cs-wrap cs-hero">
+        <div class="cs-hero-media cs-hero-media--photo" data-animate>
+          <img src="assets/escooter/hero-close.jpg" width="1000" height="1250" alt="The phone mount on a Lime e-scooter handlebar, holding a phone by its four corners." />
+        </div>
+        <div>
+          <p class="cs-tag" data-animate><strong>UX Prototyping Techniques (HCDE 351)</strong> · Product design and user testing</p>
+          <h1 class="cs-title" data-animate style="--delay:.08s">E-Scooter Phone Mount</h1>
+          <p class="cs-summary" data-animate style="--delay:.16s">A removable phone mount for shared Lime and Bird e-scooters that lets riders follow navigation with both hands on the handlebars. All three test riders attached it in under five seconds and reported no slipping over pavement and curbs. The process covered measuring, sketching, modeling, prototyping, and testing.</p>
+          <div class="cs-actions" data-animate style="--delay:.24s">
+            <a class="cs-btn cs-btn--solid" href="#decisions">See the decisions <span aria-hidden="true">↓</span></a>
+            <a class="cs-btn" href="https://youtu.be/xlNsWxd7C2s" target="_blank" rel="noopener noreferrer">Watch the demo <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="cs-meta" data-animate style="--delay:.32s; margin-top: var(--space-4);">
+            <div><dt>My Role</dt><dd>Product Designer</dd></div>
+            <div><dt>Timeline</dt><dd>May – June 2025, two weeks</dd></div>
+            <div><dt>Team</dt><dd>2 · with Elle Yamamoto</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="cs-wrap">
+        <div class="cs-methods" data-animate>
+          <div><p class="cs-stat-number">15+</p><p class="cs-stat-label">prototype iterations</p></div>
+          <ul><li>Cardboard</li><li>Soft goods</li><li>3D modeling</li><li>3D printing</li><li>Video prototyping</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="cs-section" id="problem">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Problem</p>
+        <h2 class="cs-statement" data-animate>Riders who need directions have to hold a phone or stop.</h2>
+        <div class="cs-prose" data-animate>
+          <p>New riders may not know the routes around Seattle and rely on a phone to navigate. Holding it while steering is unsafe, and stopping to check interrupts the ride. We expected this to discourage beginners, so we tested with riders of different experience levels.</p>
+          <p>Shared scooters add a constraint, since riders do not own the vehicle. For that reason, the mount has to be carried, attached for one trip, and removed without altering the scooter. We measured Lime and Bird handlebars around the University District and set five criteria.</p>
+        </div>
+        <ul class="cs-criteria" data-animate>
+          <li>Secure over rough paths</li>
+          <li>Screen visible while mounted</li>
+          <li>Touchscreen usable while mounted</li>
+          <li>Fits different phone sizes</li>
+          <li>Attaches and detaches without instruction</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH ============ -->
+    <section class="cs-section" id="approach">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Approach</p>
+        <h2 class="cs-statement" data-animate>Each prototyping method was chosen for the question it could answer.</h2>
+        <div class="cs-prose" data-animate>
+          <p>With two weeks, the main risk was spending print time on a form we had not tested. Across more than 15 iterations, we used the fastest material that could answer the current question and moved on when it no longer could.</p>
+        </div>
+        <div class="cs-table-wrap" data-animate>
+          <table class="cs-table">
+            <thead><tr><th scope="col">Method</th><th scope="col">Question</th><th scope="col">What it showed</th><th scope="col">Why we moved on</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Cardboard</th><td>Which forms hold a phone and keep it visible?</td><td>Differences in angle, visibility, and ease of use</td><td>Not durable enough to test on a ride</td></tr>
+              <tr><th scope="row">Soft goods</th><td>Can one strap adapt to different handlebars?</td><td>Light and easy to adjust</td><td>Slid, and could not hold the phone’s weight</td></tr>
+              <tr><th scope="row">3D printing</th><td>Will it fit, hold weight, and stay stable in motion?</td><td>Fit, strength, and stability on real scooters</td><td>Became the final prototype</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DECISIONS ============ -->
+    <section class="cs-section" id="decisions">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Decisions</p>
+        <h2 class="cs-statement" data-animate>Four decisions shaped the final mount.</h2>
+        <div class="cs-prose" data-animate><p>We made each decision from a test of the previous version.</p></div>
+        <article class="cs-decision cs-decision--wide" data-animate>
+          <div class="cs-decision-head">
+            <div>
+              <p class="cs-eyebrow">Decision 1</p>
+              <h3 class="cs-decision-title">Develop the phone holder and the handlebar attachment separately.</h3>
+            </div>
+            <dl class="cs-rationale">
+              <div><dt>Reason</dt><dd>The two parts have different constraints. The holder depends on phone size and screen access. The attachment depends on handlebar shape and load.</dd></div>
+              <div><dt>Trade-off</dt><dd>Testing parts alone was faster, but problems between them appeared later. The soft strap in Decision 3 adjusted well alone and failed once it carried the phone support.</dd></div>
+            </dl>
+          </div>
+          <figure class="cs-strip cs-strip--plain">
+            <div>
+              <img src="assets/escooter/sketches.jpg" width="1100" height="398" loading="lazy" alt="Digital sketches: two handlebar shapes with phone placement, four ways to grip a phone, and clamp, watch-strap, ball-and-socket, screw, snap-fit and Velcro attachments." style="--ar:2.764" />
+            </div>
+            <figcaption>Concept sketches</figcaption>
+          </figure>
+        </article>
+        <article class="cs-decision cs-decision--wide" data-animate>
+          <div class="cs-decision-head">
+            <div>
+              <p class="cs-eyebrow">Decision 2</p>
+              <h3 class="cs-decision-title">Hold the phone with elastic corner straps.</h3>
+            </div>
+            <dl class="cs-rationale">
+              <div><dt>Options</dt><dd>Rigid side clips, horizontal bands, and corner straps, compared in cardboard for stability, ease of placing and removing a phone, screen visibility, and fit across phone sizes.</dd></div>
+              <div><dt>Reason</dt><dd>Corner straps stretched to more than one phone size and left most of the screen uncovered.</dd></div>
+              <div><dt>Trade-off</dt><dd>Elastic can wear out or get wet. A participant later raised rain, and class feedback raised wear.</dd></div>
+            </dl>
+          </div>
+          <figure class="cs-strip">
+            <div>
+              <img src="assets/escooter/cardboard-bands.jpg" width="1050" height="1400" loading="lazy" alt="Cardboard holder with horizontal elastic bands." style="--ar:0.750" />
+              <img src="assets/escooter/cardboard-side.jpg" width="974" height="1300" loading="lazy" alt="Side view of a phone on a cardboard holder with a tube attachment." style="--ar:0.749" />
+              <img src="assets/escooter/cardboard-phone.jpg" width="974" height="1300" loading="lazy" alt="Phone held by rigid cardboard side clips." style="--ar:0.749" />
+              <img src="assets/escooter/cardboard-corners.jpg" width="1050" height="1400" loading="lazy" alt="Cardboard holder with elastic corner straps." style="--ar:0.750" />
+              <img src="assets/escooter/cardboard-hand.jpg" width="974" height="1300" loading="lazy" alt="Cardboard holder with sliding side clips, held open." style="--ar:0.749" />
+            </div>
+            <figcaption>Low-fi physical/cardboard iterations of the phone holder</figcaption>
+          </figure>
+          <figure class="cs-strip cs-strip--duo">
+            <div>
+              <img src="assets/escooter/holder-back.jpg" width="974" height="1300" loading="lazy" alt="Back of the printed holder, with white elastic glued into slots, beside a phone." style="--ar:0.749" />
+              <img src="assets/escooter/holder-phone.jpg" width="974" height="1300" loading="lazy" alt="Phone in the printed holder, showing the Lime map." style="--ar:0.749" />
+            </div>
+            <figcaption>3D printed phone holder with elastic. The plate has modeled indentations, scored before gluing, to keep the strips in place.</figcaption>
+          </figure>
+        </article>
+        <article class="cs-decision cs-decision--wide" data-animate>
+          <div class="cs-decision-head">
+            <div>
+              <p class="cs-eyebrow">Decision 3</p>
+              <h3 class="cs-decision-title">Replace the soft strap with a rigid clamp.</h3>
+            </div>
+            <dl class="cs-rationale">
+              <div><dt>Evidence</dt><dd>The strap was light and easy to adjust, but it slid during movement and could not hold the phone support. This was true of the second version in thicker faux leather, which was closer to real use.</dd></div>
+              <div><dt>Reason</dt><dd>A mount that slips during a ride fails its main requirement. Fitting fewer handlebars was the more acceptable limit.</dd></div>
+              <div><dt>Trade-off</dt><dd>The clamp had to be sized to specific scooters.</dd></div>
+            </dl>
+          </div>
+          <figure class="cs-strip cs-strip--duo">
+            <div>
+              <img src="assets/escooter/cardboard-velcro.jpg" width="974" height="1300" loading="lazy" alt="Cardboard attachment closed with Velcro." style="--ar:0.749" />
+              <img src="assets/escooter/cardboard-rings.jpg" width="975" height="1300" loading="lazy" alt="An open ring and a friction-locking cardboard attachment." style="--ar:0.750" />
+            </div>
+            <figcaption>Low-fi physical/cardboard iterations of the handlebar attachment</figcaption>
+          </figure>
+          <figure class="cs-strip">
+            <div>
+              <img src="assets/escooter/soft-swatches.jpg" width="348" height="465" loading="lazy" alt="Muslin and faux leather straps with Velcro and a printed loop." style="--ar:0.748" />
+              <img src="assets/escooter/soft-1.jpg" width="1050" height="1400" loading="lazy" alt="Strap with a printed loop wrapped around a handlebar." style="--ar:0.750" />
+              <img src="assets/escooter/soft-3.jpg" width="1050" height="1400" loading="lazy" alt="Phone held above the strap on a handlebar." style="--ar:0.750" />
+            </div>
+            <figcaption>Soft goods iterations</figcaption>
+          </figure>
+        </article>
+        <article class="cs-decision cs-decision--wide" data-animate>
+          <div class="cs-decision-head">
+            <div>
+              <p class="cs-eyebrow">Decision 4</p>
+              <h3 class="cs-decision-title">Use a fixed snap fit instead of an adjustable joint.</h3>
+            </div>
+            <dl class="cs-rationale">
+              <div><dt>Evidence</dt><dd>Screw and ball-socket versions were too loose to support the holder.</dd></div>
+              <div><dt>Iteration</dt><dd>The clamp had to stay in place during a ride and still come off by hand. We varied its diameter, infill pattern, infill percentage, and print orientation, and tested the fit on Lime and Bird scooters.</dd></div>
+              <div><dt>Trade-off</dt><dd>The viewing angle is fixed. With two weeks, we prioritized stability over rotation.</dd></div>
+            </dl>
+          </div>
+          <figure class="cs-strip cs-strip--cad">
+            <div>
+              <img src="assets/escooter/cad-plate-a.jpg" width="250" height="330" loading="lazy" alt="Phone plate model with four slots." style="--ar:0.758" />
+              <img src="assets/escooter/cad-plate-b.jpg" width="272" height="329" loading="lazy" alt="Phone plate model with eight slots." style="--ar:0.827" />
+              <img src="assets/escooter/cad-nut.jpg" width="164" height="174" loading="lazy" alt="Nut model." style="--ar:0.943" />
+              <img src="assets/escooter/cad-bolt.jpg" width="164" height="149" loading="lazy" alt="Bolt model." style="--ar:1.101" />
+              <img src="assets/escooter/cad-clamp.jpg" width="338" height="331" loading="lazy" alt="Open clamp model." style="--ar:1.021" />
+            </div>
+            <figcaption>3D modeling in Onshape</figcaption>
+          </figure>
+          <figure class="cs-strip">
+            <div>
+              <img src="assets/escooter/joint-screw.jpg" width="1050" height="1400" loading="lazy" alt="Printed screw and nut." style="--ar:0.750" />
+              <img src="assets/escooter/joint-ball.jpg" width="1050" height="1400" loading="lazy" alt="Printed holder on a ball-socket joint." style="--ar:0.750" />
+              <img src="assets/escooter/clamps.jpg" width="1050" height="1400" loading="lazy" alt="Printed clamps in several sizes beside earlier versions." style="--ar:0.750" />
+              <img src="assets/escooter/clamp-fit.jpg" width="412" height="324" loading="lazy" alt="A labeled clamp fitted on a Lime handlebar." style="--ar:1.272" />
+            </div>
+            <figcaption>3D printed iterations of the screw, ball-socket joint, clamp sizes, and a clamp fitted on a scooter</figcaption>
+          </figure>
+        </article>
+        <article class="cs-decision cs-decision--wide" data-animate>
+          <div class="cs-decision-head">
+            <div>
+              <p class="cs-eyebrow">Final design</p>
+              <h3 class="cs-decision-title">One printed part with an elastic phone holder.</h3>
+            </div>
+            <p class="cs-decision-note">The final version joins the plate and clamp into one part. It uses the corner straps from the cardboard stage and the clamp dimensions from the 3D printed fit tests.</p>
+          </div>
+          <figure class="cs-strip cs-strip--cad cs-strip--duo">
+            <div>
+              <img src="assets/escooter/cad-final-a.jpg" width="434" height="586" loading="lazy" alt="Final model from the front: phone plate with clamp behind." style="--ar:0.741" />
+              <img src="assets/escooter/cad-final-b.jpg" width="477" height="584" loading="lazy" alt="Final model from the back: clamp joined to the plate, with slots for elastic." style="--ar:0.817" />
+            </div>
+            <figcaption>3D modeling of the final iteration in Onshape</figcaption>
+          </figure>
+          <figure class="cs-strip">
+            <div>
+              <img src="assets/escooter/final-side.jpg" width="974" height="1300" loading="lazy" alt="Side view of the final mount holding a phone." style="--ar:0.749" />
+              <img src="assets/escooter/final-back.jpg" width="1050" height="1400" loading="lazy" alt="Back of the final mount, with clamp and elastic." style="--ar:0.750" />
+              <img src="assets/escooter/mounted-side.jpg" width="1050" height="1400" loading="lazy" alt="The final mount on a Lime scooter handlebar." style="--ar:0.750" />
+            </div>
+            <figcaption>Final iteration</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EVALUATION ============ -->
+    <section class="cs-section" id="evaluation">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Evaluation</p>
+        <h2 class="cs-statement" data-animate>Three usability tests in a real environment</h2>
+        <div class="cs-prose" data-animate>
+          <p>To evaluate the design goals, three participants with different riding experience were asked to test the mount on a ride. We collected qualitative and quantitative data on its usability and desirability, including the time to place the phone and attach the mount, ratings of screen stability, ease of use, and likelihood of use, and general thoughts and suggested changes. Testing in context gave direct feedback, showed that the final iteration is functional in real-world settings, and identified areas for improvement.</p>
+        </div>
+        <div class="cs-table-wrap" data-animate>
+          <table class="cs-table cs-table--results">
+            <thead><tr><th scope="col">Goal</th><th scope="col">What we observed</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Secure mounting</th><td>All reported a stable phone with no slipping</td><td>Met</td></tr>
+              <tr><th scope="row">Screen and touch access</th><td>All completed the app tasks without removing the phone</td><td>Met</td></tr>
+              <tr><th scope="row">Ease of attachment</th><td>All snapped the clamp on in under five seconds</td><td>Met</td></tr>
+              <tr><th scope="row">Different phone sizes</th><td>All placed their phones, but one larger phone took longer</td><td>Partly met</td></tr>
+              <tr><th scope="row">Desirability</th><td>A participant who avoided scooters said it would ease navigation; another doubted the elastic in rain</td><td>Mixed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT STEPS ============ -->
+    <section class="cs-section" id="next">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Next steps</p>
+        <h2 class="cs-statement" data-animate>Changes in order of priority</h2>
+        <div class="cs-table-wrap" data-animate>
+          <table class="cs-table">
+            <thead><tr><th scope="col">Change</th><th scope="col">Evidence</th><th scope="col">How to test it</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Replace or size the elastic</th><td>Concerns about rain and wear; one larger phone took longer</td><td>Compare silicone with small, medium, and large holders across phone sizes, dry and wet</td></tr>
+              <tr><th scope="row">Make the use clearer</th><td>Class feedback that its use was unclear</td><td>First use with no introduction, recording errors and questions</td></tr>
+              <tr><th scope="row">Test more conditions</th><td>Three participants and a limited set of surfaces</td><td>More riders, roads, and experience levels</td></tr>
+              <tr><th scope="row">Reconsider rotation</th><td>Not resolved in the time available</td><td>Rebuild the joint and repeat the stability test</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REFLECTION ============ -->
+    <section class="cs-section" id="reflection">
+      <div class="cs-wrap">
+        <p class="cs-eyebrow" data-animate>Reflection</p>
+        <h2 class="cs-statement" data-animate>Choose fidelity based on the feedback needed.</h2>
+        <div class="cs-prose" data-animate>
+          <p>Earlier work moved to detailed mockups too soon and treated prototypes as a way to present a nearly finished product. In this project, unfinished versions gave more useful feedback because each one tested a specific question. The sliding strap and the loose joints each gave us a reason to change direction before the final print.</p>
+          <p>Working as a pair showed that an idea that seems clear to one person can be interpreted differently by another. We sketched concepts and explained our reasoning to each other as we worked. It took time, but it kept us working toward the same design.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT PROJECT ============ -->
+    <section class="cs-section cs-next">
+      <div class="cs-wrap" data-animate>
+        <p class="cs-eyebrow">Next project</p>
+        <a href="dermaangel-taiwan.html">DermaAngel Taiwan <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Made by Hannah Huang © 2026</p>
+    <div class="site-footer-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#work">Work</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=202611301758"></script>
+  <script src="js/case-study.js?v=202611301758"></script>
+</body>
+</html>
